@@ -1,4 +1,4 @@
-= Welcome =
+## Welcome
 
 Welcome to the Utah Energy Balance Snowmelt Model repository.
 
