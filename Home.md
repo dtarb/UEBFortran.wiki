@@ -17,12 +17,12 @@ UEBGrid has added the capability to represent the melting of glaciers and adopte
 UEBGrid is a command line program developed using Intel Fortran XE 2011 on a Windows platform.  We have done our best to use standard platform independent Fortran so the code should work with other compilers.  We welcome comments on making this better.
 
 To run the model
-# Open a command prompt.
-# Create a path to the executable UEB\Model\UEBGrid\Release\UEBGrid.exe (or copy the executable to the folder where input data is saved)
-# Change directory to the folder where the input data is saved
-# At the prompt type: uebgrid OverallControl.dat
+`Open a command prompt.`
+`Create a path to the executable UEB\Model\UEBGrid\Release\UEBGrid.exe (or copy the executable to the folder where input data is saved)`
+`Change directory to the folder where the input data is saved`
+`At the prompt type: uebgrid OverallControl.dat`
 
-=== Project configuration ===
+### Project configuration 
 All source code is in the folder UEB\Model\
 
 The file UEB\Model\VisualStudioProjConfiguration.txt describes the configuration of UEB for compiling with Intel Fortran XE 2011 and Visual Studio.  This also includes information on obtaining and linking to the Unidata NetCDF library that we use.
@@ -30,7 +30,7 @@ The file UEB\Model\VisualStudioProjConfiguration.txt describes the configuration
 The folder UEB\Model\UEBGrid contains the Visual Studio Solution and project files.  
 UEB\Model\UEBGrid\Release contains the latest compiled executable for Windows (32 bit).
 
-==Copyright Notice==
+##Copyright Notice
 Copyright (C) 2012  David Tarboton, Utah State University, dtarb@usu.edu.  http://www.engineering.usu.edu/dtarb
 
 UEB is free software: you can redistribute it and/or modify
@@ -57,7 +57,7 @@ USA
 http://www.engineering.usu.edu/dtarb/ 
 email:  dtarb@usu.edu 
 
-==Acknowledgements==
+##Acknowledgements
 I am grateful to the following funding agencies that have supported the develoopment of UEB
 * NASA Grant NNX11AK03G has supported the development of UEBGrid
 * USDA-CREES award 2008-34552-19042 Utah Drought Management Project supported the development of the vegetation components.
