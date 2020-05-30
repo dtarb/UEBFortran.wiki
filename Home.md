@@ -17,10 +17,10 @@ UEBGrid has added the capability to represent the melting of glaciers and adopte
 UEBGrid is a command line program developed using Intel Fortran XE 2011 on a Windows platform.  We have done our best to use standard platform independent Fortran so the code should work with other compilers.  We welcome comments on making this better.
 
 To run the model
-`Open a command prompt.`
-`Create a path to the executable UEB\Model\UEBGrid\Release\UEBGrid.exe (or copy the executable to the folder where input data is saved)`
-`Change directory to the folder where the input data is saved`
-`At the prompt type: uebgrid OverallControl.dat`
+> Open a command prompt.
+> Create a path to the executable UEB\Model\UEBGrid\Release\UEBGrid.exe (or copy the executable to the folder where input data is saved)
+> Change directory to the folder where the input data is saved
+> At the prompt type: uebgrid OverallControl.dat
 
 ### Project configuration 
 All source code is in the folder UEB\Model\
