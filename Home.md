@@ -30,7 +30,7 @@ The file UEB\Model\VisualStudioProjConfiguration.txt describes the configuration
 The folder UEB\Model\UEBGrid contains the Visual Studio Solution and project files.  
 UEB\Model\UEBGrid\Release contains the latest compiled executable for Windows (32 bit).
 
-##Copyright Notice
+## Copyright Notice
 Copyright (C) 2012  David Tarboton, Utah State University, dtarb@usu.edu.  http://www.engineering.usu.edu/dtarb
 
 UEB is free software: you can redistribute it and/or modify
@@ -57,7 +57,7 @@ USA
 http://www.engineering.usu.edu/dtarb/ 
 email:  dtarb@usu.edu 
 
-##Acknowledgements
+## Acknowledgements
 I am grateful to the following funding agencies that have supported the develoopment of UEB
 * NASA Grant NNX11AK03G has supported the development of UEBGrid
 * USDA-CREES award 2008-34552-19042 Utah Drought Management Project supported the development of the vegetation components.
