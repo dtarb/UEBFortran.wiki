@@ -1,8 +1,12 @@
-Welcome to the UEBFortran wiki!= Welcome =
+= Welcome =
 
-Welcome to the Utah Energy Balance Snowmelt Model Bitbucket repository.
+Welcome to the Utah Energy Balance Snowmelt Model repository.
 
-This bitbucket repository has been developed to facilitate collaboration and open development of UEB.  The repository,issue tracker and wiki are public which means that anyone can access the source code and comment on issues.  If you would like to contribute to and commit source code changes please email me (dtarb@usu.edu).  
+This repository has been imported from Bitbucket (https://dtarb@bitbucket.org/dtarb/ueb) where it was originally developed as a Mercurial (HG) repository.
+
+Imported into Github 5/30/20 as Bitbucket is ending support for Mercurial and this was an easy way to convert to git.
+
+This repository has been developed to facilitate collaboration and open development of UEB.  The repository,issue tracker and wiki are public which means that anyone can access the source code and comment on issues.  If you would like to contribute to and commit source code changes please email me (dtarb@usu.edu).  
 
 The Utah Energy Balance (UEB) snow model is an energy balance snowmelt model developed by David Tarboton's research group, first in 1994, and updated over the years. The model is written in FORTRAN and uses a lumped representation of the snowpack and keeps track of water and energy balance. The model is driven by inputs of air temperature, precipitation, wind speed, humidity and radiation at time steps sufficient to resolve the diurnal cycle (six hours or less). The model uses physically-based calculations of radiative, sensible, latent and advective heat exchanges. A force-restore approach is used to represent surface temperature, accounting for differences between snow surface temperature and average snowpack temperature without having to introduce additional state variables. Melt outflow is a function of the liquid fraction, using Darcy's law. This allows the model to account for continued outflow even when the energy balance is negative. Because of its parsimony (few state variables - but increasing with later versions) this model is suitable for application in a distributed fashion on a grid over a watershed. There are a number of versions available. 
 
